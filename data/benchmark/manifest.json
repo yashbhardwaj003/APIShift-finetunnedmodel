@@ -1,0 +1,17 @@
+{
+  "dataset_name": "API Shift Requests to HTTPX held-out benchmark",
+  "version": "1.0.0",
+  "case_count": 80,
+  "category_counts": {
+    "basic_requests": 10,
+    "sessions_clients": 10,
+    "authentication": 10,
+    "headers_parameters_payloads": 10,
+    "error_handling": 10,
+    "async_streaming": 10,
+    "timeouts_redirects": 10,
+    "advanced_configuration": 10
+  },
+  "usage": "Evaluation only. Do not include these cases, derived variants, prompts, or expected patterns in fine-tuning data.",
+  "network_policy": "All URLs use reserved example.test domains. Benchmark runner never executes source or generated code."
+}
