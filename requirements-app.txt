@@ -1,8 +1,8 @@
 streamlit
 python-dotenv
-pydantic
+pydantic>=2.7
 groq
-google-genai
+google-genai>=2.0
 tenacity
 libcst
 pandas
