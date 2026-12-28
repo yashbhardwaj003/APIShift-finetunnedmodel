@@ -1,0 +1,81 @@
+{
+  "dataset_name": "API Shift Requests to HTTPX SFT dataset",
+  "version": "1.0.0",
+  "created_at_utc": "2026-12-27T21:56:54.858196+00:00",
+  "total_examples": 150,
+  "pattern_families": 50,
+  "category_counts": {
+    "basic_methods": 15,
+    "session_lifecycle": 15,
+    "authentication": 15,
+    "headers_query_params": 15,
+    "payloads_upload_download": 15,
+    "error_handling": 15,
+    "timeouts_redirects": 15,
+    "streaming": 15,
+    "async_patterns": 15,
+    "tls_proxy_transport": 15
+  },
+  "split_counts": {
+    "train": 90,
+    "validation": 30,
+    "internal_test": 30
+  },
+  "migration_status_counts": {
+    "completed": 123,
+    "partial": 24,
+    "needs_review": 3
+  },
+  "format": "JSONL with conversational messages: system, user, assistant",
+  "training_column": "messages",
+  "assistant_response_contract": [
+    "migrated_code",
+    "changes",
+    "warnings",
+    "migration_status"
+  ],
+  "provenance": "50 manually authored pattern families, each with 3 controlled fixture/identifier variants",
+  "split_strategy": "group split by pattern_family; 3 families/category train, 1 validation, 1 internal_test",
+  "held_out_benchmark_policy": "Stage 4 benchmark is separate and must never be added to training or validation data. This builder can check exact normalized source overlap when supplied the Stage 4 JSONL path.",
+  "notes": [
+    "Controlled variants mostly change fixture host, resource label, and generated identifier names; they are not 150 independent semantic patterns.",
+    "Review generated samples and run behavioral tests before training.",
+    "The Stage 4 80-case benchmark remains the final external held-out evaluation set.",
+    "This dataset is a learning-scale experiment, not evidence of production migration coverage."
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "record_count": 150,
+    "pattern_family_count": 50,
+    "split_counts": {
+      "train": 90,
+      "validation": 30,
+      "internal_test": 30
+    },
+    "category_counts": {
+      "basic_methods": 15,
+      "session_lifecycle": 15,
+      "authentication": 15,
+      "headers_query_params": 15,
+      "payloads_upload_download": 15,
+      "error_handling": 15,
+      "timeouts_redirects": 15,
+      "streaming": 15,
+      "async_patterns": 15,
+      "tls_proxy_transport": 15
+    },
+    "migration_status_counts": {
+      "completed": 123,
+      "partial": 24,
+      "needs_review": 3
+    },
+    "exact_benchmark_source_overlaps": 0
+  },
+  "files": {
+    "all.jsonl": "b9c217e4c0c962371b1762de18bc31e25598769be60acdf2fcb7fa5442c50541",
+    "train.jsonl": "e3857a3fc54a5a456910a9360afb4ca218256c8f4a34d2e5ce2e2cf7e5dd6050",
+    "validation.jsonl": "3480649253169794b305f50a1c249b16fffce37fb049c55dd5402a7ab08fbe9d",
+    "internal_test.jsonl": "97108cda9addb113068564ba61d2c3534c23db8bad2f7f7f492cd6fabbc86089"
+  }
+}

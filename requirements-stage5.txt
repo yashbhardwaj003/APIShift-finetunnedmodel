@@ -1,0 +1,3 @@
+# No new runtime dependencies are required if Stage 2-4 requirements are installed.
+# Dataset builder and validator use the Python standard library.
+# Dataset Studio uses Streamlit and Pandas, already present in requirements-app.txt.

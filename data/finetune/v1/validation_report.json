@@ -1,0 +1,29 @@
+{
+  "valid": true,
+  "errors": [],
+  "record_count": 150,
+  "pattern_family_count": 50,
+  "split_counts": {
+    "train": 90,
+    "validation": 30,
+    "internal_test": 30
+  },
+  "category_counts": {
+    "basic_methods": 15,
+    "session_lifecycle": 15,
+    "authentication": 15,
+    "headers_query_params": 15,
+    "payloads_upload_download": 15,
+    "error_handling": 15,
+    "timeouts_redirects": 15,
+    "streaming": 15,
+    "async_patterns": 15,
+    "tls_proxy_transport": 15
+  },
+  "migration_status_counts": {
+    "completed": 123,
+    "partial": 24,
+    "needs_review": 3
+  },
+  "exact_benchmark_source_overlaps": 0
+}

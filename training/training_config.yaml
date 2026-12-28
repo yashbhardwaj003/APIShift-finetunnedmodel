@@ -1,0 +1,22 @@
+project: api-shift
+stage: 6
+base_model: Qwen/Qwen3.5-2B
+method: SFT + LoRA
+train_file: data/finetune/v1/train.jsonl
+validation_file: data/finetune/v1/validation.jsonl
+train_examples_expected: 90
+validation_examples_expected: 30
+max_seq_length: 2048
+num_train_epochs: 3
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+learning_rate: 0.0001
+warmup_ratio: 0.05
+lora_rank: 16
+lora_alpha: 16
+lora_dropout: 0.0
+optimizer: adamw_8bit
+precision: automatic_bf16_or_fp16
+quantization: none
+seed: 3407
+external_benchmark: data/benchmark/requests_to_httpx_v1.jsonl
